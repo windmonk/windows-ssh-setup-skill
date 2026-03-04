@@ -1,0 +1,23 @@
+{
+  "skill_name": "windows-ssh-setup",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想配置免密SSH登录到我的Windows服务器，IP是192.168.1.100，用户名是admin",
+      "expected_output": "引导用户完成SSH密钥生成、Windows服务器配置、权限设置等步骤",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "ssh administrator@10.0.0.5 连接超时怎么办？",
+      "expected_output": "检查网络连通性、防火墙规则、SSH服务状态、网络配置文件等",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Windows SSH Permission denied (publickey) 错误怎么解决？",
+      "expected_output": "检查authorized_keys位置（管理员vs普通用户）、公钥格式（单行）、文件权限",
+      "files": []
+    }
+  ]
+}
